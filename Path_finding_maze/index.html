@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pathfinding Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<body class="night">
+
+<h2>Pathfinding Visualizer</h2>
+<div class="intro" id="intro">
+  <h3>How to Use</h3>
+  <p>
+    Click and drag on the grid to draw walls.<br>
+    <span class="green">Green</span> = Start,
+    <span class="red">Red</span> = End
+  </p>
+  <p>
+    Choose an algorithm to see how it explores the maze.
+  </p>
+  <button id="startBtn">Let’s Start</button>
+</div>
+
+<!-- MAIN APP -->
+<div class="app hidden" id="app">
+  <div class="controls">
+    <button id="bfs">BFS</button>
+    <button id="dfs">DFS</button>
+    <button id="astar">A*</button>
+    <button id="reset">Reset</button>
+  </div>
+
+  <div class="stats">
+    <span id="visited">Visited: 0</span>
+    <span id="path">Path Length: 0</span>
+  </div>
+
+  <canvas id="grid" width="400" height="400"></canvas>
+
+  <div class="explanation" id="explanation"></div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+
+</body>
+</html>
